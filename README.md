@@ -81,13 +81,6 @@
 
 ---
 
-## 🎯 Goals (2025)
-- 🔍 Work on **unique AI + Data Science projects**  
-- 💼 Land opportunities in **MNCs / Research / Startups**  
-- ✍️ Share my journey via **GitHub & YouTube**  
-
----
-
 ## 🌐 Find Me On
 <p align="center">
 <a href="mailto:swathykrishnamany01@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -100,13 +93,21 @@
 ---
 
 ## 📊 GitHub Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SwathyKrishna02&theme=radical&show_icons=true&hide_border=true" height="160"/>
-<img src="https://streak-stats.demolab.com?user=SwathyKrishna02&theme=radical&hide_border=true" height="160"/>
-</p>
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SwathyKrishna02&layout=compact&theme=radical&hide_border=true"/>
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SwathyKrishna02&layout=compact&theme=tokyonight)  
+
+
+
+---
+
+## 🏆 GitHub Trophies
+![Trophies](https://github-profile-trophy.vercel.app/?username=SwathyKrishna02&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15)  
+
+---
+
+## 📊 GitHub Activity Graph
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SwathyKrishna02&theme=tokyo-night)
+
+---
 
 <!-- Footer Banner -->
 <p align="center">
